@@ -1,162 +1,55 @@
 # Hi, I'm Subha Tasnia 👋
 
-🎓 Bachelor of Information Technology student majoring in **Cyber Security** at Macquarie University, Sydney
-💻 IT Help Desk experience with Microsoft 365, Active Directory, AWS IAM and ITSM ticketing tools
-🔐 Interested in IT Support, Cybersecurity, GRC, Digital Forensics, Cloud and Systems Administration
-📍 Based in Sydney, Australia
+**IT Support & Cybersecurity | Cloud, networking, digital forensics and cyber risk**  
+Sydney, Australia · Open to full-time opportunities and relocation within Australia
 
----
+I'm a **Bachelor of Information Technology (Cybersecurity) graduate from Macquarie University (2026)** with hands-on IT support experience and a growing portfolio of security investigations.
 
-## 👩‍💻 About Me
+My work includes user and access administration, Microsoft 365 and AWS support, cloud-hosted business systems, network troubleshooting, incident documentation and evidence-based risk assessment. I enjoy investigating why something happened, checking whether the evidence supports a conclusion, and explaining the result clearly.
 
-I am an IT and cybersecurity student with practical IT Help Desk experience and a strong interest in security, cloud, networking and technical support. I have experience supporting users, troubleshooting technical issues, working with ITSM platforms, and documenting technical findings clearly.
+## Featured investigations
 
-My background includes cybersecurity projects, digital forensics, cryptography, database design, networking simulations, project management and IT support documentation.
+These are separate repositories, each with its own report, supporting evidence and investigation notes.
 
-I am currently building my portfolio to demonstrate my skills in:
+| Project | What I investigated | Evidence and deliverables |
+| --- | --- | --- |
+| **[Business Email Compromise — Four Australian Incidents](https://github.com/subha378/business-email-compromise-investigation)** | How trusted emails and business processes enabled payment-redirection fraud; where independent verification could interrupt the attack | Four case files, attack-defence trees, evidence assessment, risk register, final report and presentation |
+| **[AI Data Breach Analysis — ChatGPT vs Gemini](https://github.com/subha378/ai-data-breach-analysis)** | How reliably two AI systems reported five Australian data breaches, including unsupported costs, source quality and uncertain technical claims | Five case comparisons, citation audit, analyst notes and full investigation report |
+| **[NSW Treasury — Insider Risk & Cyber Governance](https://github.com/subha378/nsw-treasury-insider-risk-management)** | Insider-related information risk, evidence limits and practical governance improvements based on public material | Risk assessment, proposed controls and 30/60/90-day roadmap, management report and recorded briefing |
 
-* IT Support and Service Desk
-* Cybersecurity Fundamentals
-* Digital Forensics
-* Network Security
-* Cloud and Identity Access Management
-* GRC, Risk and Documentation
-* Database and SQL Projects
+**Scope:** The investigations use publicly available information. The findings and proposed controls are my analysis; they are not claims of authorised access to the organisations' internal systems or implementation of controls there.
 
----
+## More published technical work
 
-## 🛠️ Technical Skills
+**[Digital Forensics & Cryptography Labs](https://github.com/subha378/digital-forensics-cryptography-labs)** — earlier hands-on work collected in one repository:
 
-### IT Support & Service Desk
+- **Windows forensic artifact analysis:** examined a provided disk-image case using Autopsy, including user accounts, device history, web artifacts and evidence-handling considerations.
+- **Symmetric encryption and hashing:** practical work with AES, Fernet and SHA-3 concepts using Python.
+- **Public-key cryptography and secure voting:** RSA, ElGamal, modular arithmetic, SHA-256 proof-of-work and voting-related security concepts.
 
-* Cherwell Service Management
-* Freshservice ITSM
-* Incident Management
-* SLA Awareness
-* User Support
-* Troubleshooting
-* Technical Documentation
+This repository is a collection of related labs, **not** the location of every project on my GitHub profile.
 
-### Microsoft, Cloud & Identity
+## Professional experience
 
-* Microsoft 365
-* Microsoft Teams, Outlook, SharePoint, OneDrive
-* Active Directory
-* Microsoft Entra ID
-* AWS IAM
-* AWS EC2, S3, WorkSpaces and WorkMail
+**Student Services & IT Support Officer — Albright Institute of Business and Language** · Oct–Dec 2026  
+Supported Microsoft 365 account provisioning, Zendesk requests, cloud-hosted LMS and student systems, access issues, network troubleshooting, data reconciliation and security-conscious record handling.
 
-### Cybersecurity
+**IT Help Desk — Smile A Pal**  
+Worked with helpdesk tools, Microsoft 365, Active Directory/Entra ID, AWS services and identity access management, assisting with user support, troubleshooting and escalation.
 
-* Digital Forensics
-* Network Security
-* Phishing Awareness
-* GRC Concepts
-* Risk Management
-* Applied Cryptography
-* Vulnerability Detection
-* Security Reporting
+## Technical skills
 
-### Tools & Technologies
+| Area | Tools and experience |
+| --- | --- |
+| **IT support & administration** | Zendesk, Cherwell, Freshservice, Microsoft 365, Windows troubleshooting, user provisioning, support documentation |
+| **Cloud & identity** | AWS IAM, EC2, S3, WorkSpaces, WorkMail; Microsoft Entra ID, Active Directory, RBAC and least privilege |
+| **Networking & security** | TCP/IP, DNS, DHCP, VPN fundamentals, Wireshark, Cisco Packet Tracer, security investigations and risk assessment |
+| **Analysis & engineering** | Python, Jupyter, SQL/MySQL, Microsoft Access, Jira, Confluence, technical reporting |
+| **Digital forensics & GRC** | Autopsy, evidence handling, MITRE ATT&CK, NIST CSF 2.0 and ISO 27001 concepts |
 
-* Python
-* SQL and MySQL
-* Microsoft Access
-* Jupyter Notebook
-* Wireshark
-* Autopsy
-* Cisco Packet Tracer
-* Jira and Confluence
-* OpenSSL
-* PARI/GP
+## Connect
 
----
+- [LinkedIn](https://www.linkedin.com/in/subha-tasnia-8816662a1/)
+- **Email:** subhatasnia2004@gmail.com
 
-## 📂 My Projects
-
-### 🔐 Applied Cryptography & Blockchain Security Project
-
-Implemented and analysed cryptographic systems including RSA, ElGamal, AES-256, SHA-256 mining puzzles and privacy-preserving secure voting concepts.
-
-**Tools:** Python, OpenSSL, Jupyter Notebook, PARI/GP
-**Skills:** RSA, ElGamal, AES, SHA-256, Public-Key Cryptography, Blockchain Security
-
----
-
-### 🧪 Digital Forensics Investigation — Seized Laptop Case Study
-
-Conducted a forensic investigation of a Windows laptop image using Autopsy. Analysed user accounts, USB devices, web searches, installed software, communication traces, unique video files and PII handling.
-
-**Tools:** Autopsy
-**Skills:** Digital Forensics, Chain of Custody, Evidence Recovery, Windows Forensics, Investigation Reporting
-
----
-
-### 🌐 Network Architecture Simulation — Mining Company Case Study
-
-Designed and simulated a secure enterprise network architecture using Cisco Packet Tracer. Configured subnetting, VLANs, routing and segmentation to improve performance, scalability and security.
-
-**Tools:** Cisco Packet Tracer
-**Skills:** Networking, TCP/IP, VLANs, Routing, Subnetting, Network Security
-
----
-
-### 🛡️ Internal Asset Watcher — Cybersecurity Project
-
-Developed a cybersecurity monitoring and penetration testing server concept for identifying internal network assets, unusual activity and potential vulnerabilities.
-
-**Tools:** Nmap, Wireshark, Python
-**Skills:** Vulnerability Detection, Asset Discovery, Network Monitoring, Reconnaissance
-
----
-
-### 🗄️ Theme Park Management System — Database Design
-
-Designed a 14-entity relational database system using conceptual, logical and physical design. Applied normalisation from 1NF to 3NF.
-
-**Tools:** SQL, Microsoft Access, MySQL
-**Skills:** Database Design, ERD, Normalisation, Data Modelling
-
----
-
-### 📋 Insolvency Firm IT Project Plan
-
-Created a complete IT project plan using Jira and Confluence, including scope, WBS, milestones, risks, resources and workflow documentation.
-
-**Tools:** Jira, Confluence
-**Skills:** Project Management, Risk Register, Documentation, Stakeholder Communication
-
----
-
-## 🎯 Career Interests
-
-I am currently seeking entry-level opportunities in:
-
-* IT Support / Service Desk
-* Technical Support
-* Cybersecurity Support
-* GRC / Risk / Compliance
-* Cloud Support
-* Application Support
-* Junior Systems Administration
-
----
-
-## 📫 Connect With Me
-
-LinkedIn: https://www.linkedin.com/in/subha-tasnia-8816662a1
-Email: [subhatasnia2004@gmail.com](mailto:subhatasnia2004@gmail.com)
-<!--
-**subha378/subha378** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*All project links above point to repositories containing published work; unpublished projects and personal tools are intentionally not listed as featured investigations.*
